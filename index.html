@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CassiniX | Launching Soon</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+font-family:Inter,sans-serif;
+
+background:
+linear-gradient(135deg,#0b0f19,#111827,#0b0f19);
+
+color:white;
+
+overflow-x:hidden;
+
+}
+
+nav{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:25px 8%;
+
+position:fixed;
+
+width:100%;
+
+background:rgba(10,10,10,.4);
+
+backdrop-filter:blur(15px);
+
+z-index:999;
+
+}
+
+.logo{
+
+font-family:Orbitron;
+
+font-size:30px;
+
+font-weight:bold;
+
+color:#f0b90b;
+
+}
+
+.hero{
+
+min-height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+padding:120px 20px;
+
+}
+
+.container{
+
+max-width:900px;
+
+}
+
+.badge{
+
+display:inline-block;
+
+padding:10px 22px;
+
+border-radius:40px;
+
+background:rgba(240,185,11,.12);
+
+color:#f0b90b;
+
+margin-bottom:30px;
+
+}
+
+h1{
+
+font-family:Orbitron;
+
+font-size:65px;
+
+line-height:1.2;
+
+margin-bottom:20px;
+
+}
+
+.gold{
+
+color:#f0b90b;
+
+}
+
+p{
+
+font-size:20px;
+
+color:#bbb;
+
+margin-bottom:35px;
+
+line-height:1.7;
+
+}
+
+.countdown{
+
+display:flex;
+
+justify-content:center;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+margin-bottom:45px;
+
+}
+
+.time{
+
+background:rgba(255,255,255,.05);
+
+backdrop-filter:blur(12px);
+
+padding:25px;
+
+border-radius:20px;
+
+width:140px;
+
+border:1px solid rgba(255,255,255,.08);
+
+}
+
+.time h2{
+
+font-size:38px;
+
+color:#f0b90b;
+
+}
+
+.time span{
+
+color:#aaa;
+
+}
+
+.waitlist{
+
+display:flex;
+
+justify-content:center;
+
+gap:15px;
+
+flex-wrap:wrap;
+
+margin-bottom:60px;
+
+}
+
+.waitlist input{
+
+padding:18px;
+
+width:350px;
+
+border:none;
+
+border-radius:12px;
+
+background:#181c24;
+
+color:white;
+
+font-size:16px;
+
+}
+
+.waitlist button{
+
+padding:18px 35px;
+
+border:none;
+
+border-radius:12px;
+
+background:#f0b90b;
+
+font-size:16px;
+
+font-weight:bold;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.waitlist button:hover{
+
+transform:translateY(-4px);
+
+box-shadow:0 0 25px rgba(240,185,11,.5);
+
+}
+
+.features{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+
+gap:25px;
+
+margin-top:70px;
+
+}
+
+.card{
+
+background:rgba(255,255,255,.05);
+
+padding:35px;
+
+border-radius:20px;
+
+backdrop-filter:blur(15px);
+
+transition:.35s;
+
+border:1px solid rgba(255,255,255,.08);
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+border-color:#f0b90b;
+
+}
+
+.card h3{
+
+margin-bottom:15px;
+
+color:#f0b90b;
+
+}
+
+footer{
+
+padding:50px;
+
+text-align:center;
+
+color:#777;
+
+margin-top:80px;
+
+border-top:1px solid #222;
+
+}
+
+@media(max-width:768px){
+
+h1{
+
+font-size:42px;
+
+}
+
+.waitlist input{
+
+width:100%;
+
+}
+
+.time{
+
+width:120px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">CassiniX</div>
+
+</nav>
+
+<section class="hero">
+
+<div class="container">
+
+<div class="badge">
+🚀 Launching Soon
+</div>
+
+<h1>
+
+The Future of <span class="gold">Premium Online Gaming</span> is Almost Here
+
+</h1>
+
+<p>
+
+CassiniX is preparing an exciting new platform. Join our Founder Club to receive launch updates, exclusive announcements, and early access opportunities when we go live.
+
+</p>
+
+<div class="countdown">
+
+<div class="time">
+<h2 id="days">90</h2>
+<span>Days</span>
+</div>
+
+<div class="time">
+<h2 id="hours">00</h2>
+<span>Hours</span>
+</div>
+
+<div class="time">
+<h2 id="minutes">00</h2>
+<span>Minutes</span>
+</div>
+
+<div class="time">
+<h2 id="seconds">00</h2>
+<span>Seconds</span>
+</div>
+
+</div>
+
+<form class="waitlist">
+
+<input
+type="email"
+placeholder="Enter your email address"
+required>
+
+<button type="submit">
+
+Join Waitlist
+
+</button>
+
+</form>
+
+<div class="features">
+
+<div class="card">
+
+<h3>🎁 Founder Club</h3>
+
+<p>
+
+Join early and be among the first to receive launch announcements and special updates.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>💎 Premium Experience</h3>
+
+<p>
+
+Designed with a modern, luxury interface focused on performance and user experience.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>🔔 Stay Updated</h3>
+
+<p>
+
+Receive important news, development updates, and launch notifications directly by email.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 CassiniX. All Rights Reserved.
+
+</footer>
+
+<script>
+
+const launch=new Date();
+
+launch.setDate(launch.getDate()+90);
+
+setInterval(()=>{
+
+const now=new Date();
+
+const diff=launch-now;
+
+const days=Math.floor(diff/(1000*60*60*24));
+
+const hours=Math.floor((diff%(1000*60*60*24))/(1000*60*60));
+
+const minutes=Math.floor((diff%(1000*60*60))/(1000*60));
+
+const seconds=Math.floor((diff%(1000*60))/1000);
+
+document.getElementById("days").innerHTML=days;
+document.getElementById("hours").innerHTML=hours;
+document.getElementById("minutes").innerHTML=minutes;
+document.getElementById("seconds").innerHTML=seconds;
+
+},1000);
+
+document.querySelector("form").addEventListener("submit",(e)=>{
+e.preventDefault();
+alert("Thank you for joining the CassiniX waitlist!");
+});
+
+</script>
+
+</body>
+</html>
